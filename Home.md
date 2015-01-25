@@ -17,8 +17,8 @@ Phylib: http://evolution.genetics.washington.edu/phylip.html
 ete2: http://pythonhosted.org/ete2/  
 ViennaRNA: http://www.tbi.univie.ac.at/RNA/index.html#download  
 
-**How to run: ** 
-**PipeLine: ** 
+**How to run:**  
+**PipeLine:**  
 Enter the path where the results should be saved.  
 Enter the path of your database for secondary structure prediction (If you don't have any, take the one in part_RNAStructure  
 Enter a valid GeneID  
