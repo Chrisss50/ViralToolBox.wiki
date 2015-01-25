@@ -1,21 +1,21 @@
-Dependencies:
-Firefox needs to be installed
-Biopython
-PDFMiner
-pycurl
-urllib
-urllib2
-time
-json
-pickle
-selenium
-pyvirtualdisplay
-PIL
-ClustalO: http://www.clustal.org/omega/
-reportlab
-Phylib: http://evolution.genetics.washington.edu/phylip.html
-ete2: http://pythonhosted.org/ete2/
-ViennaRNA: http://www.tbi.univie.ac.at/RNA/index.html#download
+Dependencies:  
+Firefox needs to be installed  
+Biopython  
+PDFMiner  
+pycurl  
+urllib  
+urllib2  
+time  
+json  
+pickle  
+selenium  
+pyvirtualdisplay  
+PIL  
+ClustalO: http://www.clustal.org/omega/  
+reportlab  
+Phylib: http://evolution.genetics.washington.edu/phylip.html  
+ete2: http://pythonhosted.org/ete2/  
+ViennaRNA: http://www.tbi.univie.ac.at/RNA/index.html#download  
 
 How to run:
 PipeLine:
