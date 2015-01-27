@@ -23,4 +23,5 @@ Run: `python get-pip.py`
 Download the requirements.txt
 
 Run following command, to let pip automatically install all missing packages:
+
 `pip install -r requirements.txt`
