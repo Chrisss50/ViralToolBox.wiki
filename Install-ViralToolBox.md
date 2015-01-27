@@ -1,0 +1,6 @@
+# Installation of ViralToolBox
+
+## Requirements
+* you need **Firefox**
+* you need **python 2.7**
+* you need the python package installer **pip**
