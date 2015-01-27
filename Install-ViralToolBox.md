@@ -18,3 +18,9 @@ Download the pip installer file:
 [https://bootstrap.pypa.io/get-pip.py](https://bootstrap.pypa.io/get-pip.py)
 
 Run: `python get-pip.py`
+
+## Install required python packages for ViralToolBox
+Download the requirements.txt
+
+Run following command, to let pip automatically install all missing packages:
+`pip install -r requirements.txt`
