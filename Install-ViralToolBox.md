@@ -11,3 +11,9 @@ There you go:
 
 ### Python 2.7
 [https://www.python.org/download/releases/2.7/](https://www.python.org/download/releases/2.7/)
+
+### pip
+Download the pip installer file:
+[https://bootstrap.pypa.io/get-pip.py](https://bootstrap.pypa.io/get-pip.py)
+
+Run: `python get-pip.py`
