@@ -7,4 +7,4 @@
 
 ### Firefox
 There you go:
-`https://www.mozilla.org/de/firefox/new/`
+`[https://www.mozilla.org/de/firefox/new/](https://www.mozilla.org/de/firefox/new/)`
