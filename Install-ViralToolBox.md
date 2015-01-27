@@ -37,3 +37,11 @@ Download the INSTALL_requirements.txt
 Run following command, to let pip automatically install all missing packages:
 
 `sudo pip install -r INSTALL_requirements.txt`
+
+### Third party python scripts for the computation
+
+ClustalO: [http://www.clustal.org/omega/]
+Phylib: [http://evolution.genetics.washington.edu/phylip.html]
+ete2: [http://pythonhosted.org/ete2/]
+ViennaRNA: [http://www.tbi.univie.ac.at/RNA/index.html#download]
+
