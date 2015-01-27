@@ -5,6 +5,7 @@ For the installation of the ViralToolBox, you will need some stuff. Just follow 
 * you need **Firefox**
 * you need **python 2.7**
 * you need the python package installer **pip**
+* you need the **Tkinter** as grafic library for the user interface
 
 ### Firefox
 There you go:
@@ -18,6 +19,17 @@ Download the pip installer file:
 [https://bootstrap.pypa.io/get-pip.py](https://bootstrap.pypa.io/get-pip.py)
 
 Run: `python get-pip.py`
+
+### Tkinter
+You will find the call for different package manager of LINUX here:
+[http://tkinter.unpythonic.net/wiki/How_to_install_Tkinter](http://tkinter.unpythonic.net/wiki/How_to_install_Tkinter)
+
+ARCH Linux: `sudo pacman -S tk`
+
+MAC-OS: [https://www.python.org/download/mac/tcltk/](https://www.python.org/download/mac/tcltk/)
+
+Windows: change your OS
+
 
 ## Install required python packages for ViralToolBox
 Download the requirements.txt
