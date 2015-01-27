@@ -12,7 +12,7 @@ There you go:
 [https://www.mozilla.org/de/firefox/new/](https://www.mozilla.org/de/firefox/new/)
 
 ### Python 2.7
-[https://www.python.org/download/releases/2.7/](https://www.python.org/download/releases/2.7/)
+[https://www.python.org/downlu can add a sidebar to your github wiki pages? Not only that, but you can also add a custom header and footer to your wiki pages. Github wiki pages are croad/releases/2.7/](https://www.python.org/download/releases/2.7/)
 
 ### pip
 Download the pip installer file:
@@ -32,8 +32,8 @@ Windows: change your OS
 
 
 ## Install required python packages for ViralToolBox
-Download the requirements.txt
+Download the INSTALL_requirements.txt
 
 Run following command, to let pip automatically install all missing packages:
 
-`pip install -r requirements.txt`
+`sudo pip install -r INSTALL_requirements.txt`
