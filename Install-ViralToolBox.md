@@ -8,3 +8,6 @@
 ### Firefox
 There you go:
 [https://www.mozilla.org/de/firefox/new/](https://www.mozilla.org/de/firefox/new/)
+
+### Python 2.7
+[https://www.python.org/download/releases/2.7/](https://www.python.org/download/releases/2.7/)
