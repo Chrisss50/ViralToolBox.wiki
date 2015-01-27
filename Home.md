@@ -10,7 +10,7 @@ json
 pickle  
 selenium  
 pyvirtualdisplay  
-PIL  
+Pillow  
 ClustalO: http://www.clustal.org/omega/  
 reportlab  
 Phylib: http://evolution.genetics.washington.edu/phylip.html  
