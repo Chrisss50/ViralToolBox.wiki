@@ -1,4 +1,5 @@
 # Installation of ViralToolBox
+For the installation of the ViralToolBox, you will need some stuff. Just follow through the guideline, it is quite strait forward.
 
 ## Requirements
 * you need **Firefox**
