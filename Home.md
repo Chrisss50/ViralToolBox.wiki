@@ -42,6 +42,9 @@ Click Compute Tree
 3) go to the folder "installer_windows"  
 4) double-click on "install_ViralToolBox.bat"  
 
+There is a slight difference in installation between Linux and Mac: under Windows the installer will additionally install the module "splinter".
+(Reason: http://stackoverflow.com/questions/21063833/python-xvfb-error-in-windows )
+
 **How to run the software ?**  
 1) go the folder "ViralTolBox"  
 2) double-click on "run_ViralToolBox.bat"  
