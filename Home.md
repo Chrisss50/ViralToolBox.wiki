@@ -34,14 +34,14 @@ Enter the path to your FastA-file
 Click Compute Tree  
 
 
-** Windows 7 **
+**Windows 7**
 
-Installation:
+**Installation:**
 1) Download the whole folder "ViralToolBox" on your HDD (as .zip fil)
 2) unpack the .zip file
 3) go to the folder "installer_windows"
 4) double-click on "install_ViralToolBox.bat"
 
-How to run the software?
+**How to run the software ?**
 1) go the folder "ViralTolBox"
 2) double-click on "run_ViralToolBox.bat"
