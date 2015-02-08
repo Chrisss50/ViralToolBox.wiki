@@ -45,3 +45,7 @@ Click Compute Tree
 **How to run the software ?**  
 1) go the folder "ViralTolBox"  
 2) double-click on "run_ViralToolBox.bat"  
+
+I) Pipeline [problem, windows doesn't have "xvfb" (only for linux). maybe use "ghostrider" module?]
+II) Comparison [works!]
+III) Phyl.tree [???]
